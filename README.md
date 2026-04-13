@@ -1,4 +1,4 @@
-# Hi, I'm Isis | Engineering & ML Researcher
+# Hi, I'm Isis | Engineering student 
 
 <p align="left">
 <img src="https://img.shields.io/badge/School-Centrale_Méditerranée-blue?style=flat-square&logo=gitbook&logoColor=white" />
@@ -6,12 +6,8 @@
 <img src="https://img.shields.io/badge/Location-Marseille,_France-lightgrey?style=flat-square&logo=googlemaps&logoColor=red" />
 </p>
 
-### About My Work
-I am a Computer Science Engineering student at Centrale Méditerranée. My work focuses on the intersection of Informatics, Applied ML, and Computational Fluid Dynamics (CFD). I’m currently dedicated to maritime energy efficiency, exploring how we can harness high-frequency sensor data and fluid physics to predict and optimize ship power consumption.
-
-* **Currently working on:** Deep learning architectures for ship resistance prediction.
-* **Exploring:** Physics-Informed Neural Networks (PINNs) for fluid flow.
-* **Learning:** Advanced OpenFOAM workflows and Scalable ML Pipelines.
+### About Me
+I am an engineering student at Centrale Méditerranée. I work at the LIS laboratory alongside my studies on a project to develop a semi-parametric hybrid model for predicting ship power. 
 
 ---
 
